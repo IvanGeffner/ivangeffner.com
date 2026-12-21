@@ -211,6 +211,16 @@ h3 { font-size: 1rem; margin: 0 0 0.75rem; }
 .copy:hover { border-color: var(--accent); }
 .math { font-family: var(--serif); font-style: italic; white-space: nowrap; }
 
+/* Teaching */
+.teaching { display: grid; gap: 2rem; max-width: 680px; }
+.teaching h3 { color: var(--muted); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.courses { list-style: none; padding: 0; margin: 0; }
+.courses li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.6rem 0; border-top: 1px dashed var(--line); }
+.courses li:first-child { border-top: 0; padding-top: 0; }
+.course { font-weight: 500; }
+.courses .when { font-size: 0.88rem; text-align: right; white-space: nowrap; }
+.tag { white-space: nowrap; font-size: 0.72rem; font-weight: 600; padding: 0.05rem 0.4rem; border-radius: 4px; margin-left: 0.3rem; background: var(--accent-soft); color: var(--accent); vertical-align: 0.1em; }
+
 /* Projects */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .card-meta { color: var(--muted); font-size: 0.8rem; }
@@ -235,6 +245,8 @@ h3 { font-size: 1rem; margin: 0 0 0.75rem; }
   h1 { font-size: 2.2rem; }
   .themes, .cards, .about-grid { grid-template-columns: 1fr; }
   .about-grid { gap: 1.5rem; }
+  .courses li { flex-direction: column; gap: 0.1rem; }
+  .courses .when { text-align: left; white-space: normal; }
   .year-group { grid-template-columns: 1fr; gap: 0; }
   .year { padding-top: 0.5rem; }
   .nav ul { gap: 1.1rem; }
