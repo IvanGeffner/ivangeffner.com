@@ -1,3 +1,139 @@
+% Single source of truth for publications.
+% Used by the CV (cv-llt.tex, via biber) and by the website (build_pubs.py).
+%
+% Website-only fields (the CV ignores them):
+%   shortvenue short label shown on the website, e.g. {EC 2024}. Omit for arXiv preprints.
+%   topics  comma-separated, any of: mediators, infodesign, welfare, distributed, combinatorics
+%   arxiv   arXiv identifier, e.g. {2312.14745}
+%   pdf     path to a local PDF, e.g. {assets/paper.pdf}
+%   weburl  any other link (journal page, repository)
+% Add keywords = {website} to show an entry on the website but not in the CV.
+% Entries are listed newest first; the website keeps this order within each year.
+
+@article{geffner2026payment,
+  title={Sender-Receiver Games with Payment Commitments},
+  author={Geffner, Ivan},
+  journal={arXiv preprint arXiv:2610.05588},
+  year={2026},
+  arxiv={2610.05588},
+  topics={infodesign, welfare},
+  abstract={We study sender-receiver games in which players commit, before the state is drawn, to payments contingent on the subsequently verified state and the receiver's action. Payments may be transferred or burned, serving as contractual guarantees or promised tips. We analyze equilibrium guarantees, welfare, and computational complexity. For arbitrary finite action sets, we characterize pessimistic utility guarantees under unilateral commitments. Sender-only and sender-first commitments have worst-equilibrium welfare equal to the best constant-action welfare. Simultaneous commitments can instead reduce welfare below every equilibrium of the original game. Neither simultaneous nor sender-first commitments always admit an efficient equilibrium. Receiver-first commitments always admit an efficiently computable welfare-maximizing equilibrium, but can also reduce worst-equilibrium welfare. For binary actions, we characterize their entire equilibrium payoff region. With binary actions, optimal receiver commitments are computable in linear time, whereas optimizing deterministic sender commitments is NP-hard. Privately randomized sender commitments admit an exact $O(n\log n)$ algorithm, with an optimal lottery over at most two schemes differing at only one state. This yields an additive approximation by deterministic commitments. For arbitrary finite action sets, optimal privately randomized sender payoffs equal Bayesian persuasion values: ordinary persuasion with burning alone, and persuasion with nonnegative compliance payments when transfers are allowed. These equivalences yield polynomial-time algorithms with polynomial-size commitment lotteries.}
+}
+
+@inproceedings{geffner2025info,
+  title={Optimal Information Design in Sender-Receiver Cheap Talk Interactions},
+  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle={Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge},
+  volume={437},
+  pages={31--45},
+  year={2025},
+  doi={10.4204/EPTCS.437.5},
+  shortvenue={TARK 2025},
+  arxiv={2401.03671},
+  topics={infodesign},
+  abstract={This paper considers the dynamics of cheap talk interactions between an oblivious receiver and a sender with different amounts of information. Even though it may seem that having additional information about the state of the game is always beneficial to the sender, we show that there are cases in which garbling the information of a fully informed sender can improve not only receiver's utility in equilibrium, but also that of the sender herself. We also provide efficient algorithms that output the optimal amount of information in sender-receiver scenarios with binary actions and extend some of these results to settings with multiple senders and one receiver.}
+}
+
+@article{geffner2025competition,
+  title={When Competition Helps: Achieving Optimal Traffic Flow with Multiple Autonomous Planners},
+  author={Geffner, Ivan and Karpas, Erez and Tennenholtz, Moshe},
+  journal={arXiv preprint arXiv:2508.07145},
+  year={2025},
+  arxiv={2508.07145},
+  pdf={assets/Routing_Planners.pdf},
+  topics={welfare},
+  abstract={The inefficiency of selfish routing in congested networks is a classical problem in algorithmic game theory, often captured by the Price of Anarchy (i.e., the ratio between the social cost of decentralized decisions and that of a centrally optimized solution.) With the advent of autonomous vehicles, capable of receiving and executing centrally assigned routes, it is natural to ask whether their deployment can eliminate this inefficiency. At first glance, a central authority could simply compute an optimal traffic assignment and instruct each vehicle to follow its assigned path. However, this vision overlooks critical challenges: routes must be individually rational (no vehicle has an incentive to deviate), and in practice, multiple planning agents (e.g., different companies) may coexist and compete. Surprisingly, we show that such competition is not merely an obstacle but a necessary ingredient for achieving optimal outcomes. In this work, we design a routing mechanism that embraces competition and converges to an optimal assignment, starting from the classical Pigou network as a foundational case.}
+}
+
+@article{geffner2025maximizing,
+  title={Maximizing Social Welfare with Side Payments},
+  author={Geffner, Ivan and Oesterheld, Caspar and Conitzer, Vincent},
+  journal={arXiv preprint arXiv:2508.07147},
+  year={2025},
+  arxiv={2508.07147},
+  pdf={assets/EQ_Commitments.pdf},
+  topics={welfare},
+  abstract={We examine normal-form games in which players may \emph{pre-commit} to outcome-contingent transfers before choosing their actions. In the one-shot version of this model, Jackson and Wilkie showed that side contracting can backfire: even a game with a Pareto-optimal Nash equilibrium can devolve into inefficient equilibria once unbounded, simultaneous commitments are allowed. The root cause is a prisoner's dilemma effect, where each player can exploit her commitment power to reshape the equilibrium in her favor, harming overall welfare. To circumvent this problem we introduce a \emph{staged-commitment} protocol. Players may pledge transfers only in small, capped increments over multiple rounds, and the phase continues only with unanimous consent. We prove that, starting from any finite game $Γ$ with a non-degenerate Nash equilibrium $\vecσ$, this protocol implements every welfare-maximizing payoff profile that \emph{strictly} Pareto-improves $\vecσ$. Thus, gradual and bounded commitments restore the full efficiency potential of side payments while avoiding the inefficiencies identified by Jackson and Wilkie.}
+}
+
+@inproceedings{geffner2024making,
+  title={Making a {Nash} Equilibrium Resilient to Coalitions},
+  author={Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle={Proceedings of the 25th ACM Conference on Economics and Computation},
+  pages={213--238},
+  year={2024},
+  shortvenue={EC 2024},
+  arxiv={2312.14745},
+  topics={mediators},
+  abstract={Nash equilibrium is often heralded as a guiding principle for rational decision-making in strategic interactions. However, it is well-known that Nash equilibrium sometimes fails as a reliable predictor of outcomes, with two of the most notable issues being the fact that it is not resilient to collusion and that there may be multiple Nash equilibria in a single game. In this paper, we show that a mechanism designer can get around these two issues for free by expanding the action sets of the original game. More precisely, given a normal-form or Bayesian game $Γ$ and a Nash equilibrium $\vecσ$ in $Γ$, a mechanism designer can construct a new game $Γ^{\vecσ}$ by expanding the action set of each player and defining appropriate utilities in the action profiles that were not already in the original game. We show that the designer can construct $Γ^{\vecσ}$ in such a way that (a) $\vecσ$ is a semi-strong Nash equilibrium of $Γ^{\vecσ}$, and (b) $\vecσ$ Pareto-dominates or quasi Pareto-dominates all other Nash equilibria of $Γ^{\vecσ}$.}
+}
+
+@article{geffner2024communication,
+  title={Communication Games, Sequential Equilibrium, and Mediators},
+  author={Geffner, Ivan and Halpern, Joseph Y},
+  journal={Journal of Economic Theory},
+  volume={221},
+  pages={105890},
+  year={2024},
+  publisher={Elsevier},
+  shortvenue={Journal of Economic Theory},
+  arxiv={2309.14618},
+  topics={mediators},
+  abstract={We consider $k$-resilient sequential equilibria, strategy profiles where no player in a coalition of at most $k$ players believes that it can increase its utility by deviating, regardless of its local state. We prove that all $k$-resilient sequential equilibria that can be implemented with a trusted mediator can also be implemented without the mediator in a synchronous system of $n$ players if $n >3k$. In asynchronous systems, where there is no global notion of time and messages may take arbitrarily long to get to their recipient, we prove that a $k$-resilient sequential equilibrium with a mediator can be implemented without the mediator if $n > 4k$. These results match the lower bounds given by Abraham, Dolev, and Halpern (2008) and Geffner and Halpern (2023) for implementing a Nash equilibrium without a mediator (which are easily seen to apply to implementing a sequential equilibrium) and improve the results of Gerardi, who showed that, in the case that $k=1$, a sequential equilibrium can be implemented in synchronous systems if $n \ge 5$.}
+}
+
+@article{geffner2024bounding,
+  title={Bounding the Communication Complexity of Fault-Tolerant Common Coin Tossing},
+  author={Geffner, Ivan and Halpern, Joseph Y},
+  journal={ACM Transactions on Computation Theory},
+  volume={16},
+  number={3},
+  pages={1--10},
+  year={2024},
+  publisher={ACM New York, NY},
+  shortvenue={ACM TOCT},
+  arxiv={2312.14775},
+  topics={distributed},
+  abstract={Protocols for tossing a common coin play a key role in the vast majority of implementations of consensus. Even though the common coins in the literature are usually \emph{fair} (they have equal chance of landing heads or tails), we focus on the problem of implementing a \emph{biased} common coin such that the probability of landing heads is $p \in [0,1]$. Even though biased common coins can be implemented using fair common coins, we show that this can require significant inter-party communication. In fact, we show that there is no bound on the number of messages needed to generate a common coin of bias $p$ in a way that tolerates even one malicious agent, even if we restrict $p$ to an arbitrary infinite subset of $[0,1]$ (e.g., rational numbers of the form $1/2^n$) and assume that the system is synchronous. By way of contrast, if we do not require the protocol to tolerate a faulty agent, we can do this. Thus, the cause of the message complexity is the requirement of fault tolerance.}
+}
+
+@article{arieli2023value,
+  title={The Value of Mediation in Long Cheap Talk},
+  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  journal={arXiv preprint arXiv:2312.14793},
+  year={2023},
+  arxiv={2312.14793},
+  topics={mediators, infodesign},
+  abstract={In this paper, we study an extension of the classic long cheap talk equilibrium introduced by Aumann and Hart (2003), and ask how much can the players benefit from having a trusted mediator compared with the standard unmediated model. We focus on a setting where a fully informed sender without commitment power must disclose its information to influence the behavior of a self-interested receiver. We show that, in the case of binary actions, even though a mediator does not help neither the sender nor the receiver directly, it may still allow improving the payoff of an external decision-maker whose utility is affected by the realized state and the receiver's action. Moreover, we show that if there are more than two actions, there exist games in which both the sender and the receiver simultaneously benefit from mediation.}
+}
+
+@inproceedings{arieli2023resilient,
+  title={Resilient Information Aggregation},
+  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle={Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge},
+  volume={379},
+  pages={31--45},
+  year={2023},
+  doi={10.4204/EPTCS.379.6},
+  shortvenue={TARK 2023},
+  arxiv={2307.05054},
+  topics={infodesign},
+  abstract={In an information aggregation game, a set of senders interact with a receiver through a mediator. Each sender observes the state of the world and communicates a message to the mediator, who recommends an action to the receiver based on the messages received. The payoff of the senders and of the receiver depend on both the state of the world and the action selected by the receiver. This setting extends the celebrated cheap talk model in two aspects: there are many senders (as opposed to just one) and there is a mediator. From a practical perspective, this setting captures platforms in which strategic experts advice is aggregated in service of action recommendations to the user. We aim at finding an optimal mediator/platform that maximizes the users' welfare given highly resilient incentive compatibility requirements on the equilibrium selected: we want the platform to be incentive compatible for the receiver/user when selecting the recommended action, and we want it to be resilient against group deviations by the senders/experts. We provide highly positive answers to this challenge, manifested through efficient algorithms.}
+}
+
+@inproceedings{arieli2023mediated,
+  title={Mediated Cheap Talk Design},
+  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={37},
+  pages={5456--5463},
+  year={2023},
+  shortvenue={AAAI 2023},
+  arxiv={2211.14670},
+  topics={infodesign, mediators},
+  abstract={We study an information design problem with two informed senders and a receiver in which, in contrast to traditional Bayesian persuasion settings, senders do not have commitment power. In our setting, a trusted mediator/platform gathers data from the senders and recommends the receiver which action to play. We characterize the set of implementable action distributions that can be obtained in equilibrium, and provide an $O(n \log n)$ algorithm (where $n$ is the number of states) that computes the optimal equilibrium for the senders. Additionally, we show that the optimal equilibrium for the receiver can be obtained by a simple revelation mechanism.}
+}
+
 @article{geffner2023lower,
   title={Lower Bounds on Implementing Mediators in Asynchronous Systems with Rational and Malicious Agents},
   author={Geffner, Ivan and Halpern, Joseph Y},
@@ -6,124 +142,60 @@
   number={2},
   pages={1--21},
   year={2023},
-  publisher={ACM New York, NY}
+  publisher={ACM New York, NY},
+  doi={10.1145/3578579},
+  shortvenue={Journal of the ACM},
+  arxiv={2104.02759},
+  topics={mediators, distributed},
+  abstract={Abraham, Dolev, Geffner, and Halpern proved that, in asynchronous systems, a $(k,t)$-robust equilibrium for $n$ players and a trusted mediator can be implemented without the mediator as long as $n > 4(k+t)$, where an equilibrium is $(k,t)$-robust if, roughly speaking, no coalition of $t$ players can decrease the payoff of any of the other players, and no coalition of $k$ players can increase their payoff by deviating. We prove that this bound is tight, in the sense that if $n \le 4(k+t)$ there exist $(k,t)$-robust equilibria with a mediator that cannot be implemented by the players alone. Even though implementing $(k,t)$-robust mediators seems closely related to implementing asynchronous multiparty $(k+t)$-secure computation, to the best of our knowledge there is no known straightforward reduction from one problem to another. Nevertheless, we show that there is a non-trivial reduction from a slightly weaker notion of $(k+t)$-secure computation, which we call $(k+t)$-strict secure computation, to implementing $(k,t)$-robust mediators. We prove the desired lower bound by showing that there are functions on $n$ variables that cannot be $(k+t)$-strictly securely computed if $n \le 4(k+t)$. This also provides a simple alternative proof for the well-known lower bound of $4t+1$ on asynchronous secure computation in the presence of up to $t$ malicious agents.}
 }
 
-
-@inproceedings{geffner2024making,
-  title={Making a Nash Equilibrium Resilient to Coalitions},
-  author={Geffner, Ivan and Tennenholtz, Moshe},
-  booktitle={Proceedings of the 25th ACM Conference on Economics and Computation},
-  pages={213--238},
-  year={2024}
-}
-
-@article{geffner2024communication,
-  title={Communication games, sequential equilibrium, and mediators},
-  author={Geffner, Ivan and Halpern, Joseph Y},
-  journal={Journal of Economic Theory},
-  volume={221},
-  pages={105890},
-  year={2024},
-  publisher={Elsevier}
-}
-
-@inproceedings{abraham2019implementing,
-  title={Implementing mediators with asynchronous cheap talk},
-  author={Abraham, Ittai and Dolev, Danny and Geffner, Ivan and Halpern, Joseph Y},
-  booktitle={Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing},
-  pages={501--510},
-  year={2019}
+@phdthesis{geffner2021thesis,
+  title={Implementing Mediators with Cheap Talk},
+  author={Geffner, Ivan},
+  school={Cornell University},
+  year={2021},
+  keywords={website},
+  shortvenue={PhD thesis, Cornell},
+  weburl={https://ecommons.cornell.edu/handle/1813/110547},
+  topics={mediators}
 }
 
 @inproceedings{geffner2021security,
-  title={Security in asynchronous interactive systems},
+  title={Security in Asynchronous Interactive Systems},
   author={Geffner, Ivan and Halpern, Joseph Y},
   booktitle={International Symposium on Stabilizing, Safety, and Security of Distributed Systems},
   pages={123--140},
   year={2021},
-  organization={Springer}
+  organization={Springer},
+  shortvenue={SSS 2021},
+  arxiv={1906.02069},
+  topics={distributed, mediators},
+  abstract={Secure function computation has been thoroughly studied and optimized in the past decades. We extend techniques used for secure computation to simulate arbitrary protocols involving a mediator. The key feature of our notion of simulation is that it is bidirectional: not only does the simulation produce only outputs that could happen in the original protocol, but the simulation produces all such outputs. In a synchronous system, it can be shown that this requirement can already be achieved by the standard notion of secure computation. However, in an asynchronous system, new subtleties arise because the scheduler can influence the output. We provide a construction that is secure if $n > 4t$, where $t$ is the number malicious agents, which is provably the best possible. We also show that our construction satisfies additional security properties even if $3t < n \le 4t$.}
 }
 
-@inproceedings{arieli2023mediated,
-  title={Mediated cheap talk design},
-  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  volume={37},
-  pages={5456--5463},
-  year={2023}
-}
-
-@Inproceedings{arieli2023resilient,
-  author    = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
-  year      = {2023},
-  title     = {Resilient Information Aggregation},
-  booktitle = {Proceedings of the Conference on
-               Theoretical Aspects of Rationality and Knowledge},
-  volume    = {379},
-  pages     = {31-45},
-  doi       = {10.4204/EPTCS.379.6},
-}
-
-@article{geffner2024bounding,
-  title={Bounding the communication complexity of fault-tolerant common coin tossing},
-  author={Geffner, Ivan and Halpern, Joseph Y},
-  journal={ACM Transactions on Computation Theory},
-  volume={16},
-  number={3},
-  pages={1--10},
-  year={2024},
-  publisher={ACM New York, NY}
-}
-
-@article{arieli2023value,
-  title={The Value of Mediation in Long Cheap Talk},
-  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
-  journal={arXiv preprint arXiv:2312.14793},
-  year={2023}
-}
-
-@article{arieli2024receiver,
-  title={Receiver-Oriented Cheap Talk Design},
-  author={Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
-  journal={arXiv preprint arXiv:2401.03671},
-  year={2024}
+@inproceedings{abraham2019implementing,
+  title={Implementing Mediators with Asynchronous Cheap Talk},
+  author={Abraham, Ittai and Dolev, Danny and Geffner, Ivan and Halpern, Joseph Y},
+  booktitle={Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing},
+  pages={501--510},
+  year={2019},
+  doi={10.1145/3293611.3331623},
+  shortvenue={PODC 2019},
+  arxiv={1806.01214},
+  topics={mediators, distributed},
+  abstract={A mediator can help non-cooperative agents obtain an equilibrium that may otherwise not be possible. We study the ability of players to obtain the same equilibrium without a mediator, using only cheap talk, that is, nonbinding pre-play communication. Previous work has considered this problem in a synchronous setting. Here we consider the effect of asynchrony on the problem, and provide upper bounds for implementing mediators. Considering asynchronous environments introduces new subtleties, including exactly what solution concept is most appropriate and determining what move is played if the cheap talk goes on forever. Different results are obtained depending on whether the move after such "infinite play" is under the control of the players or part of the description of the game.}
 }
 
 @article{geffner2017counting,
-  title={Counting outerplanar maps},
+  title={Counting Outerplanar Maps},
   author={Geffner, Ivan and Noy Serrano, Marcos},
   journal={Electronic journal of combinatorics},
   volume={24},
   number={2},
   pages={1--8},
-  year={2017}
-}
-
-@inproceedings{geffner2025info,
-    title = {Optimal Information Design in Sender-Receiver Cheap Talk Interactions},
-    author = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
-    booktitle= {Proceedings of the Conference on
-               Theoretical Aspects of Rationality and Knowledge},
-    year = {2025},
-}
-
-@article{geffner2025maximizing,
-  title={Maximizing Social Welfare with Side Payments},
-  author={Geffner, Ivan and Oesterheld, Caspar and Conitzer, Vincent},
-  journal={arXiv preprint arXiv:2508.07147},
-  year={2025}
-}
-
-@article{geffner2025competition,
-  title={When Competition Helps: Achieving Optimal Traffic Flow with Multiple Autonomous Planners},
-  author={Geffner, Ivan and Karpas, Erez and Tennenholtz, Moshe},
-  journal={arXiv preprint arXiv:2508.07145},
-  year={2025}
-}
-@article{geffner2026payment,
-  title={Sender-Receiver Games with Payment Commitments},
-  author={Geffner, Ivan},
-  journal={arXiv preprint arXiv:2610.05588},
-  year={2026}
+  year={2017},
+  shortvenue={Electron. J. Combin.},
+  weburl={https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p3},
+  topics={combinatorics}
 }

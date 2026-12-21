@@ -3,187 +3,432 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ivan Geffner</title>
-  <meta name="description" content="Ivan Geffner, Assistant Professor of Mathematics at Utrecht University. Game theory, algorithms, distributed computing and cryptography.">
+  <title>Ivan Geffner · Utrecht University</title>
+  <meta name="description" content="Ivan Geffner is an assistant professor of mathematics at Utrecht University working on game theory, information design and distributed computing.">
+  <link rel="canonical" href="https://ivangeffner.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ivan Geffner">
+  <meta property="og:description" content="Assistant Professor of Mathematics at Utrecht University. Game theory, information design and distributed computing.">
+  <meta property="og:url" content="https://ivangeffner.com/">
+  <meta property="og:image" content="https://ivangeffner.com/assets/photo.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ivan Geffner",
+    "url": "https://ivangeffner.com/",
+    "image": "https://ivangeffner.com/assets/photo.jpg",
+    "jobTitle": "Assistant Professor",
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "Utrecht University" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Cornell University" },
+      { "@type": "CollegeOrUniversity", "name": "Polytechnic University of Catalonia" }
+    ],
+    "knowsAbout": ["Game theory", "Information design", "Distributed computing", "Cryptography", "Algorithms"]
+  }
+  </script>
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="site-header">
-  <nav class="wrap nav">
+  <nav class="wrap nav" aria-label="Main">
     <a class="brand" href="#top">Ivan Geffner</a>
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#outreach">Outreach</a></li>
+      <li class="hide-sm"><a href="#outreach">Outreach</a></li>
+      <li class="hide-sm"><a href="#about">About</a></li>
       <li><a href="assets/CV.pdf">CV</a></li>
     </ul>
   </nav>
 </header>
 
-<main id="top" class="wrap">
+<main id="main" class="wrap">
 
-  <section class="hero">
+  <section class="hero" id="top">
     <div class="hero-text">
       <h1>Ivan Geffner</h1>
       <p class="role">Assistant Professor · Mathematics Department · Utrecht University</p>
-      <p>Hi! I work on <strong>(algorithmic) game theory</strong>, <strong>algorithms</strong>,
-        <strong>cryptography</strong>, <strong>complexity</strong> and <strong>distributed systems</strong>,
-        with a recurring question: when can rational agents who talk to each other do as well as
-        if a trusted mediator were helping them?</p>
-      <p>I'm also passionate about getting young students into STEM. In my spare time I exercise,
-        play the ukulele, work on personal projects, or play soccer, board games and video games.</p>
+      <p class="lead">I work at the intersection of game theory, distributed computing and cryptography.
+        Much of my research asks when self-interested agents can achieve, just by talking to each other,
+        what they could achieve with the help of a trusted mediator, and how information, commitments
+        and payments shape the outcome of strategic interactions.</p>
       <ul class="links">
         <li><a class="email" data-user="i.e.geffnerfuenmayor" data-domain="uu.nl" data-show="address">i.e.geffnerfuenmayor [at] uu.nl</a></li>
-        <li><a href="assets/CV.pdf">CV (PDF)</a></li>
+        <li><a href="assets/CV.pdf">CV</a></li>
+        <!-- Profile links: uncomment and fill in.
+        <li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li>
+        <li><a href="https://dblp.org/pid/XXXX.html">DBLP</a></li>
+        <li><a href="https://orcid.org/XXXX-XXXX-XXXX-XXXX">ORCID</a></li>
+        -->
       </ul>
     </div>
-    <img class="portrait" src="assets/photo.jpg" alt="Portrait of Ivan Geffner" width="480" height="600">
+    <img class="portrait" src="assets/photo.jpg" alt="Ivan Geffner" width="480" height="600">
   </section>
 
   <section id="research">
-    <h2>Background</h2>
-    <ol class="timeline">
-      <li><span class="when">2024–</span><span><strong>Assistant Professor</strong>, Utrecht University</span></li>
-      <li><span class="when">2024</span><span>Postdoc, Carnegie Mellon University (FOCAL lab), hosted by Vincent Conitzer</span></li>
-      <li><span class="when">2021–23</span><span>Postdoc, Technion, hosted by Moshe Tennenholtz, Itai Arieli and Inbal Talgam-Cohen</span></li>
-      <li><span class="when">2021</span><span>Ph.D. in Mathematics, Cornell University, advised by Joseph Y. Halpern</span></li>
-      <li><span class="when">2014</span><span>M.Sc. in Advanced Mathematics, Polytechnic University of Catalonia, advised by Marc Noy</span></li>
-    </ol>
+    <h2>Research</h2>
+    <div class="themes">
+      <a class="theme" href="#publications" data-topic="mediators">
+        <span class="theme-title">Mediators &amp; cheap talk</span>
+        <span>When can players replace a trusted mediator by communicating among themselves, even in
+          asynchronous systems with rational and malicious agents? Protocols, impossibility results,
+          and ways to make equilibria resilient to coalitions.</span>
+        <span class="theme-more">Papers →</span>
+      </a>
+      <a class="theme" href="#publications" data-topic="infodesign">
+        <span class="theme-title">Information design</span>
+        <span>How much should an informed sender know, and how should conversations between senders
+          and receivers be structured (through mediators, over many rounds, or with commitments) so that
+          everyone is better off?</span>
+        <span class="theme-more">Papers →</span>
+      </a>
+      <a class="theme" href="#publications" data-topic="welfare">
+        <span class="theme-title">Commitments &amp; welfare</span>
+        <span>How commitments, side payments and competition between planners can steer self-interested
+          agents towards efficient outcomes, from normal-form games to traffic routing.</span>
+        <span class="theme-more">Papers →</span>
+      </a>
+      <a class="theme" href="#publications" data-topic="distributed">
+        <span class="theme-title">Distributed computing</span>
+        <span>Fault-tolerant protocols for asynchronous systems: common coins, secure computation, and
+          the communication cost of tolerating malicious agents.</span>
+        <span class="theme-more">Papers →</span>
+      </a>
+    </div>
   </section>
 
   <section id="publications">
     <h2>Publications</h2>
-
-    <h3 class="year">2026</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Sender-Receiver Games with Payment Commitments</p>
+    <!-- PUBS:START -->
+    <div class="filters" role="group" aria-label="Filter publications by topic">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>15</span></button>
+      <button type="button" class="chip" data-filter="mediators" aria-pressed="false">Mediators &amp; cheap talk <span>8</span></button>
+      <button type="button" class="chip" data-filter="infodesign" aria-pressed="false">Information design <span>5</span></button>
+      <button type="button" class="chip" data-filter="welfare" aria-pressed="false">Commitments &amp; welfare <span>3</span></button>
+      <button type="button" class="chip" data-filter="distributed" aria-pressed="false">Distributed computing <span>4</span></button>
+      <button type="button" class="chip" data-filter="combinatorics" aria-pressed="false">Combinatorics <span>1</span></button>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2026</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="infodesign welfare">
+        <p class="title"><a href="https://arxiv.org/abs/2610.05588">Sender-Receiver Games with Payment Commitments</a></p>
         <p class="authors"><b>I. Geffner</b></p>
-        <p class="meta"><span class="venue">Preprint</span><a href="https://arxiv.org/abs/2610.05588">arXiv</a></p>
+        <div class="meta"><span class="venue venue-preprint" title="arXiv preprint arXiv:2610.05588">Preprint</span><a href="https://arxiv.org/abs/2610.05588">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2026payment" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2026payment" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2026payment">We study sender-receiver games in which players commit, before the state is drawn, to payments contingent on the subsequently verified state and the receiver's action. Payments may be transferred or burned, serving as contractual guarantees or promised tips. We analyze equilibrium guarantees, welfare, and computational complexity. For arbitrary finite action sets, we characterize pessimistic utility guarantees under unilateral commitments. Sender-only and sender-first commitments have worst-equilibrium welfare equal to the best constant-action welfare. Simultaneous commitments can instead reduce welfare below every equilibrium of the original game. Neither simultaneous nor sender-first commitments always admit an efficient equilibrium. Receiver-first commitments always admit an efficiently computable welfare-maximizing equilibrium, but can also reduce worst-equilibrium welfare. For binary actions, we characterize their entire equilibrium payoff region. With binary actions, optimal receiver commitments are computable in linear time, whereas optimizing deterministic sender commitments is NP-hard. Privately randomized sender commitments admit an exact <span class="math">O(n log n)</span> algorithm, with an optimal lottery over at most two schemes differing at only one state. This yields an additive approximation by deterministic commitments. For arbitrary finite action sets, optimal privately randomized sender payoffs equal Bayesian persuasion values: ordinary persuasion with burning alone, and persuasion with nonnegative compliance payments when transfers are allowed. These equivalences yield polynomial-time algorithms with polynomial-size commitment lotteries.</div><div class="panel bibtex" id="bib-geffner2026payment"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2026payment,
+  title         = {Sender-Receiver Games with Payment Commitments},
+  author        = {Geffner, Ivan},
+  journal       = {arXiv preprint arXiv:2610.05588},
+  year          = {2026},
+  eprint        = {2610.05588},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2025</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Optimal Information Design in Sender-Receiver Cheap-Talk Interactions</p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2025</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="infodesign">
+        <p class="title"><a href="https://arxiv.org/abs/2401.03671">Optimal Information Design in Sender-Receiver Cheap Talk Interactions</a></p>
         <p class="authors">I. Arieli, <b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">TARK 2025</span><a href="https://arxiv.org/abs/2401.03671">arXiv</a></p>
+        <div class="meta"><span class="venue venue-conference" title="Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge">TARK 2025</span><a href="https://arxiv.org/abs/2401.03671">arXiv</a><a href="https://doi.org/10.4204/EPTCS.437.5">DOI</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2025info" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2025info" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2025info">This paper considers the dynamics of cheap talk interactions between an oblivious receiver and a sender with different amounts of information. Even though it may seem that having additional information about the state of the game is always beneficial to the sender, we show that there are cases in which garbling the information of a fully informed sender can improve not only receiver's utility in equilibrium, but also that of the sender herself. We also provide efficient algorithms that output the optimal amount of information in sender-receiver scenarios with binary actions and extend some of these results to settings with multiple senders and one receiver.</div><div class="panel bibtex" id="bib-geffner2025info"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{geffner2025info,
+  title         = {Optimal Information Design in Sender-Receiver Cheap Talk Interactions},
+  author        = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle     = {Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge},
+  volume        = {437},
+  pages         = {31--45},
+  year          = {2025},
+  doi           = {10.4204/EPTCS.437.5},
+  eprint        = {2401.03671},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">When Competition Helps: Achieving Optimal Traffic Flow with Multiple Autonomous Planners</p>
+      <li class="pub" data-topics="welfare">
+        <p class="title"><a href="https://arxiv.org/abs/2508.07145">When Competition Helps: Achieving Optimal Traffic Flow with Multiple Autonomous Planners</a></p>
         <p class="authors"><b>I. Geffner</b>, E. Karpas, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">Preprint</span><a href="https://arxiv.org/abs/2508.07145">arXiv</a><a href="assets/Routing_Planners.pdf">PDF</a></p>
+        <div class="meta"><span class="venue venue-preprint" title="arXiv preprint arXiv:2508.07145">Preprint</span><a href="https://arxiv.org/abs/2508.07145">arXiv</a><a href="assets/Routing_Planners.pdf">PDF</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2025competition" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2025competition" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2025competition">The inefficiency of selfish routing in congested networks is a classical problem in algorithmic game theory, often captured by the Price of Anarchy (i.e., the ratio between the social cost of decentralized decisions and that of a centrally optimized solution.) With the advent of autonomous vehicles, capable of receiving and executing centrally assigned routes, it is natural to ask whether their deployment can eliminate this inefficiency. At first glance, a central authority could simply compute an optimal traffic assignment and instruct each vehicle to follow its assigned path. However, this vision overlooks critical challenges: routes must be individually rational (no vehicle has an incentive to deviate), and in practice, multiple planning agents (e.g., different companies) may coexist and compete. Surprisingly, we show that such competition is not merely an obstacle but a necessary ingredient for achieving optimal outcomes. In this work, we design a routing mechanism that embraces competition and converges to an optimal assignment, starting from the classical Pigou network as a foundational case.</div><div class="panel bibtex" id="bib-geffner2025competition"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2025competition,
+  title         = {When Competition Helps: Achieving Optimal Traffic Flow with Multiple Autonomous Planners},
+  author        = {Geffner, Ivan and Karpas, Erez and Tennenholtz, Moshe},
+  journal       = {arXiv preprint arXiv:2508.07145},
+  year          = {2025},
+  eprint        = {2508.07145},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Maximizing Social Welfare with Side Payments</p>
+      <li class="pub" data-topics="welfare">
+        <p class="title"><a href="https://arxiv.org/abs/2508.07147">Maximizing Social Welfare with Side Payments</a></p>
         <p class="authors"><b>I. Geffner</b>, C. Oesterheld, V. Conitzer</p>
-        <p class="meta"><span class="venue">Preprint</span><a href="https://arxiv.org/abs/2508.07147">arXiv</a><a href="assets/EQ_Commitments.pdf">PDF</a></p>
+        <div class="meta"><span class="venue venue-preprint" title="arXiv preprint arXiv:2508.07147">Preprint</span><a href="https://arxiv.org/abs/2508.07147">arXiv</a><a href="assets/EQ_Commitments.pdf">PDF</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2025maximizing" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2025maximizing" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2025maximizing">We examine normal-form games in which players may <em>pre-commit</em> to outcome-contingent transfers before choosing their actions. In the one-shot version of this model, Jackson and Wilkie showed that side contracting can backfire: even a game with a Pareto-optimal Nash equilibrium can devolve into inefficient equilibria once unbounded, simultaneous commitments are allowed. The root cause is a prisoner's dilemma effect, where each player can exploit her commitment power to reshape the equilibrium in her favor, harming overall welfare. To circumvent this problem we introduce a <em>staged-commitment</em> protocol. Players may pledge transfers only in small, capped increments over multiple rounds, and the phase continues only with unanimous consent. We prove that, starting from any finite game <span class="math">Γ</span> with a non-degenerate Nash equilibrium <span class="math">σ⃗</span>, this protocol implements every welfare-maximizing payoff profile that <em>strictly</em> Pareto-improves <span class="math">σ⃗</span>. Thus, gradual and bounded commitments restore the full efficiency potential of side payments while avoiding the inefficiencies identified by Jackson and Wilkie.</div><div class="panel bibtex" id="bib-geffner2025maximizing"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2025maximizing,
+  title         = {Maximizing Social Welfare with Side Payments},
+  author        = {Geffner, Ivan and Oesterheld, Caspar and Conitzer, Vincent},
+  journal       = {arXiv preprint arXiv:2508.07147},
+  year          = {2025},
+  eprint        = {2508.07147},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2024</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Receiver-Oriented Cheap Talk Design</p>
-        <p class="authors">I. Arieli, <b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">Preprint</span><a href="https://arxiv.org/abs/2401.03671">arXiv</a></p>
-      </li>
-      <li>
-        <p class="title">Making a Nash Equilibrium Resilient to Coalitions</p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2024</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="mediators">
+        <p class="title"><a href="https://arxiv.org/abs/2312.14745">Making a Nash Equilibrium Resilient to Coalitions</a></p>
         <p class="authors"><b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">EC 2024</span><a href="https://arxiv.org/abs/2312.14745">arXiv</a></p>
+        <div class="meta"><span class="venue venue-conference" title="Proceedings of the 25th ACM Conference on Economics and Computation">EC 2024</span><a href="https://arxiv.org/abs/2312.14745">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2024making" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2024making" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2024making">Nash equilibrium is often heralded as a guiding principle for rational decision-making in strategic interactions. However, it is well-known that Nash equilibrium sometimes fails as a reliable predictor of outcomes, with two of the most notable issues being the fact that it is not resilient to collusion and that there may be multiple Nash equilibria in a single game. In this paper, we show that a mechanism designer can get around these two issues for free by expanding the action sets of the original game. More precisely, given a normal-form or Bayesian game <span class="math">Γ</span> and a Nash equilibrium <span class="math">σ⃗</span> in <span class="math">Γ</span>, a mechanism designer can construct a new game <span class="math">Γ<sup>σ⃗</sup></span> by expanding the action set of each player and defining appropriate utilities in the action profiles that were not already in the original game. We show that the designer can construct <span class="math">Γ<sup>σ⃗</sup></span> in such a way that (a) <span class="math">σ⃗</span> is a semi-strong Nash equilibrium of <span class="math">Γ<sup>σ⃗</sup></span>, and (b) <span class="math">σ⃗</span> Pareto-dominates or quasi Pareto-dominates all other Nash equilibria of <span class="math">Γ<sup>σ⃗</sup></span>.</div><div class="panel bibtex" id="bib-geffner2024making"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{geffner2024making,
+  title         = {Making a {Nash} Equilibrium Resilient to Coalitions},
+  author        = {Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle     = {Proceedings of the 25th ACM Conference on Economics and Computation},
+  pages         = {213--238},
+  year          = {2024},
+  eprint        = {2312.14745},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Communication Games, Sequential Equilibrium, and Mediators</p>
+      <li class="pub" data-topics="mediators">
+        <p class="title"><a href="https://arxiv.org/abs/2309.14618">Communication Games, Sequential Equilibrium, and Mediators</a></p>
         <p class="authors"><b>I. Geffner</b>, J. Y. Halpern</p>
-        <p class="meta"><span class="venue">Journal of Economic Theory</span><a href="https://arxiv.org/abs/2309.14618">arXiv</a></p>
+        <div class="meta"><span class="venue venue-journal">Journal of Economic Theory</span><a href="https://arxiv.org/abs/2309.14618">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2024communication" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2024communication" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2024communication">We consider <span class="math">k</span>-resilient sequential equilibria, strategy profiles where no player in a coalition of at most <span class="math">k</span> players believes that it can increase its utility by deviating, regardless of its local state. We prove that all <span class="math">k</span>-resilient sequential equilibria that can be implemented with a trusted mediator can also be implemented without the mediator in a synchronous system of <span class="math">n</span> players if <span class="math">n &gt; 3k</span>. In asynchronous systems, where there is no global notion of time and messages may take arbitrarily long to get to their recipient, we prove that a <span class="math">k</span>-resilient sequential equilibrium with a mediator can be implemented without the mediator if <span class="math">n &gt; 4k</span>. These results match the lower bounds given by Abraham, Dolev, and Halpern (2008) and Geffner and Halpern (2023) for implementing a Nash equilibrium without a mediator (which are easily seen to apply to implementing a sequential equilibrium) and improve the results of Gerardi, who showed that, in the case that <span class="math">k = 1</span>, a sequential equilibrium can be implemented in synchronous systems if <span class="math">n ≥ 5</span>.</div><div class="panel bibtex" id="bib-geffner2024communication"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2024communication,
+  title         = {Communication Games, Sequential Equilibrium, and Mediators},
+  author        = {Geffner, Ivan and Halpern, Joseph Y},
+  journal       = {Journal of Economic Theory},
+  volume        = {221},
+  pages         = {105890},
+  year          = {2024},
+  publisher     = {Elsevier},
+  eprint        = {2309.14618},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Bounding the Communication Complexity of Fault-Tolerant Common Coin Tossing</p>
+      <li class="pub" data-topics="distributed">
+        <p class="title"><a href="https://arxiv.org/abs/2312.14775">Bounding the Communication Complexity of Fault-Tolerant Common Coin Tossing</a></p>
         <p class="authors"><b>I. Geffner</b>, J. Y. Halpern</p>
-        <p class="meta"><span class="venue">ACM Transactions on Computation Theory</span><a href="https://arxiv.org/abs/2312.14775">arXiv</a></p>
+        <div class="meta"><span class="venue venue-journal" title="ACM Transactions on Computation Theory">ACM TOCT</span><a href="https://arxiv.org/abs/2312.14775">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2024bounding" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2024bounding" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2024bounding">Protocols for tossing a common coin play a key role in the vast majority of implementations of consensus. Even though the common coins in the literature are usually <em>fair</em> (they have equal chance of landing heads or tails), we focus on the problem of implementing a <em>biased</em> common coin such that the probability of landing heads is <span class="math">p ∈ [0,1]</span>. Even though biased common coins can be implemented using fair common coins, we show that this can require significant inter-party communication. In fact, we show that there is no bound on the number of messages needed to generate a common coin of bias <span class="math">p</span> in a way that tolerates even one malicious agent, even if we restrict <span class="math">p</span> to an arbitrary infinite subset of <span class="math">[0,1]</span> (e.g., rational numbers of the form <span class="math">1/2<sup>n</sup></span>) and assume that the system is synchronous. By way of contrast, if we do not require the protocol to tolerate a faulty agent, we can do this. Thus, the cause of the message complexity is the requirement of fault tolerance.</div><div class="panel bibtex" id="bib-geffner2024bounding"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2024bounding,
+  title         = {Bounding the Communication Complexity of Fault-Tolerant Common Coin Tossing},
+  author        = {Geffner, Ivan and Halpern, Joseph Y},
+  journal       = {ACM Transactions on Computation Theory},
+  volume        = {16},
+  number        = {3},
+  pages         = {1--10},
+  year          = {2024},
+  publisher     = {ACM New York, NY},
+  eprint        = {2312.14775},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2023</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">The Value of Mediation in Long Cheap Talk</p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2023</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="mediators infodesign">
+        <p class="title"><a href="https://arxiv.org/abs/2312.14793">The Value of Mediation in Long Cheap Talk</a></p>
         <p class="authors">I. Arieli, <b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">Preprint</span><a href="https://arxiv.org/abs/2312.14793">arXiv</a></p>
+        <div class="meta"><span class="venue venue-preprint" title="arXiv preprint arXiv:2312.14793">Preprint</span><a href="https://arxiv.org/abs/2312.14793">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-arieli2023value" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-arieli2023value" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-arieli2023value">In this paper, we study an extension of the classic long cheap talk equilibrium introduced by Aumann and Hart (2003), and ask how much can the players benefit from having a trusted mediator compared with the standard unmediated model. We focus on a setting where a fully informed sender without commitment power must disclose its information to influence the behavior of a self-interested receiver. We show that, in the case of binary actions, even though a mediator does not help neither the sender nor the receiver directly, it may still allow improving the payoff of an external decision-maker whose utility is affected by the realized state and the receiver's action. Moreover, we show that if there are more than two actions, there exist games in which both the sender and the receiver simultaneously benefit from mediation.</div><div class="panel bibtex" id="bib-arieli2023value"><button type="button" class="copy" hidden>Copy</button><pre>@article{arieli2023value,
+  title         = {The Value of Mediation in Long Cheap Talk},
+  author        = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  journal       = {arXiv preprint arXiv:2312.14793},
+  year          = {2023},
+  eprint        = {2312.14793},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Resilient Information Aggregation</p>
+      <li class="pub" data-topics="infodesign">
+        <p class="title"><a href="https://arxiv.org/abs/2307.05054">Resilient Information Aggregation</a></p>
         <p class="authors">I. Arieli, <b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">TARK 2023</span><a href="https://arxiv.org/abs/2307.05054">arXiv</a><a href="https://doi.org/10.4204/EPTCS.379.6">DOI</a></p>
+        <div class="meta"><span class="venue venue-conference" title="Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge">TARK 2023</span><a href="https://arxiv.org/abs/2307.05054">arXiv</a><a href="https://doi.org/10.4204/EPTCS.379.6">DOI</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-arieli2023resilient" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-arieli2023resilient" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-arieli2023resilient">In an information aggregation game, a set of senders interact with a receiver through a mediator. Each sender observes the state of the world and communicates a message to the mediator, who recommends an action to the receiver based on the messages received. The payoff of the senders and of the receiver depend on both the state of the world and the action selected by the receiver. This setting extends the celebrated cheap talk model in two aspects: there are many senders (as opposed to just one) and there is a mediator. From a practical perspective, this setting captures platforms in which strategic experts advice is aggregated in service of action recommendations to the user. We aim at finding an optimal mediator/platform that maximizes the users' welfare given highly resilient incentive compatibility requirements on the equilibrium selected: we want the platform to be incentive compatible for the receiver/user when selecting the recommended action, and we want it to be resilient against group deviations by the senders/experts. We provide highly positive answers to this challenge, manifested through efficient algorithms.</div><div class="panel bibtex" id="bib-arieli2023resilient"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{arieli2023resilient,
+  title         = {Resilient Information Aggregation},
+  author        = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle     = {Proceedings of the Conference on Theoretical Aspects of Rationality and Knowledge},
+  volume        = {379},
+  pages         = {31--45},
+  year          = {2023},
+  doi           = {10.4204/EPTCS.379.6},
+  eprint        = {2307.05054},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Mediated Cheap Talk Design</p>
+      <li class="pub" data-topics="infodesign mediators">
+        <p class="title"><a href="https://arxiv.org/abs/2211.14670">Mediated Cheap Talk Design</a></p>
         <p class="authors">I. Arieli, <b>I. Geffner</b>, M. Tennenholtz</p>
-        <p class="meta"><span class="venue">AAAI 2023</span><a href="https://arxiv.org/abs/2211.14670">arXiv</a></p>
+        <div class="meta"><span class="venue venue-conference" title="Proceedings of the AAAI Conference on Artificial Intelligence">AAAI 2023</span><a href="https://arxiv.org/abs/2211.14670">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-arieli2023mediated" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-arieli2023mediated" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-arieli2023mediated">We study an information design problem with two informed senders and a receiver in which, in contrast to traditional Bayesian persuasion settings, senders do not have commitment power. In our setting, a trusted mediator/platform gathers data from the senders and recommends the receiver which action to play. We characterize the set of implementable action distributions that can be obtained in equilibrium, and provide an <span class="math">O(n log n)</span> algorithm (where <span class="math">n</span> is the number of states) that computes the optimal equilibrium for the senders. Additionally, we show that the optimal equilibrium for the receiver can be obtained by a simple revelation mechanism.</div><div class="panel bibtex" id="bib-arieli2023mediated"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{arieli2023mediated,
+  title         = {Mediated Cheap Talk Design},
+  author        = {Arieli, Itai and Geffner, Ivan and Tennenholtz, Moshe},
+  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume        = {37},
+  pages         = {5456--5463},
+  year          = {2023},
+  eprint        = {2211.14670},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Lower Bounds on Implementing Mediators in Asynchronous Systems with Rational and Malicious Agents</p>
+      <li class="pub" data-topics="mediators distributed">
+        <p class="title"><a href="https://arxiv.org/abs/2104.02759">Lower Bounds on Implementing Mediators in Asynchronous Systems with Rational and Malicious Agents</a></p>
         <p class="authors"><b>I. Geffner</b>, J. Y. Halpern</p>
-        <p class="meta"><span class="venue">Journal of the ACM</span><a href="https://dl.acm.org/doi/10.1145/3578579">DOI</a></p>
+        <div class="meta"><span class="venue venue-journal">Journal of the ACM</span><a href="https://arxiv.org/abs/2104.02759">arXiv</a><a href="https://doi.org/10.1145/3578579">DOI</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2023lower" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2023lower" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2023lower">Abraham, Dolev, Geffner, and Halpern proved that, in asynchronous systems, a <span class="math">(k,t)</span>-robust equilibrium for <span class="math">n</span> players and a trusted mediator can be implemented without the mediator as long as <span class="math">n &gt; 4(k + t)</span>, where an equilibrium is <span class="math">(k,t)</span>-robust if, roughly speaking, no coalition of <span class="math">t</span> players can decrease the payoff of any of the other players, and no coalition of <span class="math">k</span> players can increase their payoff by deviating. We prove that this bound is tight, in the sense that if <span class="math">n ≤ 4(k + t)</span> there exist <span class="math">(k,t)</span>-robust equilibria with a mediator that cannot be implemented by the players alone. Even though implementing <span class="math">(k,t)</span>-robust mediators seems closely related to implementing asynchronous multiparty <span class="math">(k + t)</span>-secure computation, to the best of our knowledge there is no known straightforward reduction from one problem to another. Nevertheless, we show that there is a non-trivial reduction from a slightly weaker notion of <span class="math">(k + t)</span>-secure computation, which we call <span class="math">(k + t)</span>-strict secure computation, to implementing <span class="math">(k,t)</span>-robust mediators. We prove the desired lower bound by showing that there are functions on <span class="math">n</span> variables that cannot be <span class="math">(k + t)</span>-strictly securely computed if <span class="math">n ≤ 4(k + t)</span>. This also provides a simple alternative proof for the well-known lower bound of <span class="math">4t + 1</span> on asynchronous secure computation in the presence of up to <span class="math">t</span> malicious agents.</div><div class="panel bibtex" id="bib-geffner2023lower"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2023lower,
+  title         = {Lower Bounds on Implementing Mediators in Asynchronous Systems with Rational and Malicious Agents},
+  author        = {Geffner, Ivan and Halpern, Joseph Y},
+  journal       = {Journal of the ACM},
+  volume        = {70},
+  number        = {2},
+  pages         = {1--21},
+  year          = {2023},
+  publisher     = {ACM New York, NY},
+  doi           = {10.1145/3578579},
+  eprint        = {2104.02759},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2021</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Implementing Mediators with Cheap Talk</p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2021</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="mediators">
+        <p class="title"><a href="https://ecommons.cornell.edu/handle/1813/110547">Implementing Mediators with Cheap Talk</a></p>
         <p class="authors"><b>I. Geffner</b></p>
-        <p class="meta"><span class="venue">Ph.D. thesis, Cornell University</span><a href="https://ecommons.cornell.edu/handle/1813/110547">eCommons</a></p>
+        <div class="meta"><span class="venue venue-thesis" title="Cornell University">PhD thesis, Cornell</span><a href="https://ecommons.cornell.edu/handle/1813/110547">Thesis</a><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2021thesis" hidden>BibTeX</button></div>
+        <div class="panel bibtex" id="bib-geffner2021thesis"><button type="button" class="copy" hidden>Copy</button><pre>@phdthesis{geffner2021thesis,
+  title  = {Implementing Mediators with Cheap Talk},
+  author = {Geffner, Ivan},
+  school = {Cornell University},
+  year   = {2021}
+}</pre></div>
       </li>
-      <li>
-        <p class="title">Security in Asynchronous Interactive Systems</p>
+      <li class="pub" data-topics="distributed mediators">
+        <p class="title"><a href="https://arxiv.org/abs/1906.02069">Security in Asynchronous Interactive Systems</a></p>
         <p class="authors"><b>I. Geffner</b>, J. Y. Halpern</p>
-        <p class="meta"><span class="venue">SSS 2021</span><a href="https://arxiv.org/abs/1906.02069">arXiv</a></p>
+        <div class="meta"><span class="venue venue-conference" title="International Symposium on Stabilizing, Safety, and Security of Distributed Systems">SSS 2021</span><a href="https://arxiv.org/abs/1906.02069">arXiv</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-geffner2021security" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2021security" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-geffner2021security">Secure function computation has been thoroughly studied and optimized in the past decades. We extend techniques used for secure computation to simulate arbitrary protocols involving a mediator. The key feature of our notion of simulation is that it is bidirectional: not only does the simulation produce only outputs that could happen in the original protocol, but the simulation produces all such outputs. In a synchronous system, it can be shown that this requirement can already be achieved by the standard notion of secure computation. However, in an asynchronous system, new subtleties arise because the scheduler can influence the output. We provide a construction that is secure if <span class="math">n &gt; 4t</span>, where <span class="math">t</span> is the number malicious agents, which is provably the best possible. We also show that our construction satisfies additional security properties even if <span class="math">3t &lt; n ≤ 4t</span>.</div><div class="panel bibtex" id="bib-geffner2021security"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{geffner2021security,
+  title         = {Security in Asynchronous Interactive Systems},
+  author        = {Geffner, Ivan and Halpern, Joseph Y},
+  booktitle     = {International Symposium on Stabilizing, Safety, and Security of Distributed Systems},
+  pages         = {123--140},
+  year          = {2021},
+  organization  = {Springer},
+  eprint        = {1906.02069},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2019</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Implementing Mediators with Asynchronous Cheap Talk</p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2019</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="mediators distributed">
+        <p class="title"><a href="https://arxiv.org/abs/1806.01214">Implementing Mediators with Asynchronous Cheap Talk</a></p>
         <p class="authors">I. Abraham, D. Dolev, <b>I. Geffner</b>, J. Y. Halpern</p>
-        <p class="meta"><span class="venue">PODC 2019</span><a href="https://arxiv.org/abs/1806.01214">arXiv</a><a href="https://dl.acm.org/doi/10.1145/3293611.3331623">DOI</a></p>
+        <div class="meta"><span class="venue venue-conference" title="Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing">PODC 2019</span><a href="https://arxiv.org/abs/1806.01214">arXiv</a><a href="https://doi.org/10.1145/3293611.3331623">DOI</a><button type="button" class="toggle" aria-expanded="false" aria-controls="abs-abraham2019implementing" hidden>Abstract</button><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-abraham2019implementing" hidden>BibTeX</button></div>
+        <div class="panel abstract" id="abs-abraham2019implementing">A mediator can help non-cooperative agents obtain an equilibrium that may otherwise not be possible. We study the ability of players to obtain the same equilibrium without a mediator, using only cheap talk, that is, nonbinding pre-play communication. Previous work has considered this problem in a synchronous setting. Here we consider the effect of asynchrony on the problem, and provide upper bounds for implementing mediators. Considering asynchronous environments introduces new subtleties, including exactly what solution concept is most appropriate and determining what move is played if the cheap talk goes on forever. Different results are obtained depending on whether the move after such "infinite play" is under the control of the players or part of the description of the game.</div><div class="panel bibtex" id="bib-abraham2019implementing"><button type="button" class="copy" hidden>Copy</button><pre>@inproceedings{abraham2019implementing,
+  title         = {Implementing Mediators with Asynchronous Cheap Talk},
+  author        = {Abraham, Ittai and Dolev, Danny and Geffner, Ivan and Halpern, Joseph Y},
+  booktitle     = {Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing},
+  pages         = {501--510},
+  year          = {2019},
+  doi           = {10.1145/3293611.3331623},
+  eprint        = {1806.01214},
+  archiveprefix = {arXiv}
+}</pre></div>
       </li>
-    </ul>
-
-    <h3 class="year">2017</h3>
-    <ul class="pubs">
-      <li>
-        <p class="title">Counting Outerplanar Maps</p>
-        <p class="authors"><b>I. Geffner</b>, M. Noy</p>
-        <p class="meta"><span class="venue">Electronic Journal of Combinatorics</span><a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p3">Journal</a></p>
+      </ul>
+    </div>
+    <div class="year-group">
+      <h3 class="year">2017</h3>
+      <ul class="pubs">
+      <li class="pub" data-topics="combinatorics">
+        <p class="title"><a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p3">Counting Outerplanar Maps</a></p>
+        <p class="authors"><b>I. Geffner</b>, M. Noy Serrano</p>
+        <div class="meta"><span class="venue venue-journal" title="Electronic journal of combinatorics">Electron. J. Combin.</span><a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p3">Journal</a><button type="button" class="toggle" aria-expanded="false" aria-controls="bib-geffner2017counting" hidden>BibTeX</button></div>
+        <div class="panel bibtex" id="bib-geffner2017counting"><button type="button" class="copy" hidden>Copy</button><pre>@article{geffner2017counting,
+  title   = {Counting Outerplanar Maps},
+  author  = {Geffner, Ivan and Noy Serrano, Marcos},
+  journal = {Electronic journal of combinatorics},
+  volume  = {24},
+  number  = {2},
+  pages   = {1--8},
+  year    = {2017}
+}</pre></div>
       </li>
-    </ul>
+      </ul>
+    </div>
+    <!-- PUBS:END -->
   </section>
 
   <section id="outreach">
     <h2>Projects &amp; outreach</h2>
+    <p class="section-lead">I care a lot about getting young students excited about mathematics and programming.</p>
     <div class="cards">
       <a class="card" href="https://www.coliseum.ai/">
-        <span class="card-meta">2018– · Founder &amp; lead developer</span>
+        <span class="card-meta">Since 2018 · Founder &amp; lead developer</span>
         <span class="card-title">AI Coliseum</span>
         <span>A non-profit platform that runs yearly AI programming competitions, courses for high and middle school students in Catalonia, and stages of the Catalan Informatics Olympiad.</span>
       </a>
       <a class="card" href="https://olimpiada-informatica.cat/tallers-de-programacio-i-matematiques/#taller_programa">
-        <span class="card-meta">Founder &amp; organizer</span>
+        <span class="card-meta">Since 2021 · Founder &amp; organizer</span>
         <span class="card-title">Taller Programa</span>
         <span>An open online programming course for high school students in Barcelona. Around 100 students sign up each year.</span>
       </a>
       <a class="card" href="https://olimpiada-informatica.cat/tallers-de-programacio-i-matematiques/#taller_demostra">
-        <span class="card-meta">2021– · Founder &amp; organizer</span>
+        <span class="card-meta">Since 2021 · Founder &amp; organizer</span>
         <span class="card-title">Taller Demostra</span>
         <span>An open course for students who want to go beyond the math taught at school. Around 80 students sign up each year.</span>
       </a>
     </div>
     <p class="note">I've also been a volunteer instructor for the Catalan Mathematical Olympiad (since 2009) and Informatics Olympiad (since 2013) training courses.</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Before joining Utrecht I was a postdoc at Carnegie Mellon and at the Technion. I did my Ph.D. at
+      Cornell, and studied mathematics at the Polytechnic University of Catalonia in Barcelona. In my spare time I like to exercise, play the ukulele, work on personal
+      projects, or play soccer, board games and video games.</p>
+
+    <div class="about-grid">
+      <div>
+        <h3>Career</h3>
+        <ol class="timeline">
+          <li><span class="when">2024–</span><span><strong>Assistant Professor</strong>, Utrecht University</span></li>
+          <li><span class="when">2024</span><span>Postdoc, Carnegie Mellon University (FOCAL lab), with Vincent Conitzer</span></li>
+          <li><span class="when">2021–23</span><span>Postdoc, Technion, with Moshe Tennenholtz, Itai Arieli and Inbal Talgam-Cohen</span></li>
+          <li><span class="when">2021</span><span>Ph.D. in Mathematics, Cornell University, advised by Joseph Y. Halpern</span></li>
+          <li><span class="when">2014</span><span>M.Sc. in Advanced Mathematics, Polytechnic University of Catalonia, advised by Marc Noy</span></li>
+          <li><span class="when">2013</span><span>B.Sc. in Mathematics, Polytechnic University of Catalonia</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <ul class="plain">
+          <li>AAAI program committee (2025)</li>
+          <li>Reviewer for <em>Journal of Economic Theory</em> and <em>Mathematics of Operations Research</em></li>
+        </ul>
+        <h3>Competitions</h3>
+        <ul class="plain">
+          <li>International Mathematical Olympiad, bronze medal (2009)</li>
+          <li>International Mathematics Competition, first prize (2013)</li>
+          <li>SWERC programming contest, first place (2013)</li>
+          <li>MIT Battlecode, first place (2020)</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
 </main>
@@ -199,6 +444,50 @@
     a.href = "mailto:" + addr;
     if (a.dataset.show === "address") a.textContent = addr;
   });
+
+  // Publication filters.
+  (function () {
+    var chips = document.querySelectorAll(".chip");
+    function applyFilter(topic) {
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.filter === topic)); });
+      document.querySelectorAll(".pub").forEach(function (p) {
+        p.hidden = topic !== "all" && p.dataset.topics.split(" ").indexOf(topic) < 0;
+      });
+      document.querySelectorAll(".year-group").forEach(function (g) {
+        g.hidden = !g.querySelector(".pub:not([hidden])");
+      });
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () { applyFilter(c.dataset.filter); });
+    });
+    document.querySelectorAll(".theme").forEach(function (t) {
+      t.addEventListener("click", function () { applyFilter(t.dataset.topic); });
+    });
+
+    // Abstract / BibTeX toggles: panels start visible (for no-JS visitors) and are hidden here.
+    document.querySelectorAll(".pub .toggle").forEach(function (b) {
+      var panel = document.getElementById(b.getAttribute("aria-controls"));
+      panel.hidden = true;
+      b.hidden = false;
+      b.addEventListener("click", function () {
+        var open = b.getAttribute("aria-expanded") !== "true";
+        b.setAttribute("aria-expanded", String(open));
+        panel.hidden = !open;
+      });
+    });
+
+    // Copy BibTeX.
+    document.querySelectorAll(".copy").forEach(function (b) {
+      if (!navigator.clipboard) return;
+      b.hidden = false;
+      b.addEventListener("click", function () {
+        navigator.clipboard.writeText(b.nextElementSibling.textContent).then(function () {
+          b.textContent = "Copied";
+          setTimeout(function () { b.textContent = "Copy"; }, 1500);
+        });
+      });
+    });
+  })();
 </script>
 
 </body>
