@@ -39,5 +39,7 @@ HostGator takes about a minute to publish DNS edits.
 - Email addresses are not written literally in `index.html`: links use `class="email"` with
   `data-user`/`data-domain`, and the script at the bottom assembles them.
 - Don't state personal facts about Ivan that he hasn't confirmed.
+- Courses are listed in two places: the Teaching section of `index.html` and `cv/teaching.tex`.
+  Update both.
 - After visual changes, check the page at desktop width and at 390px (e.g. headless Edge screenshot
   of an iframe, since headless windows have a minimum width).
